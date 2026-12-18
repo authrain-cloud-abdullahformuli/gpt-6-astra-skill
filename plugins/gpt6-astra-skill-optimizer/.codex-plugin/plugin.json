@@ -1,0 +1,33 @@
+{
+  "name": "gpt6-astra-skill-optimizer",
+  "version": "1.0.3",
+  "description": "Focused Astra Skill Optimizer workflow for adapting one selected project and its explicitly related Skills to GPT-6/Astra behavior.",
+  "author": {
+    "name": "Abdullah Formuli",
+    "email": "authrainmedia@gmail.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "gpt-6-astra",
+    "skill",
+    "audit",
+    "evidence",
+    "safety"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Astra Skill Optimizer",
+    "shortDescription": "Audit and adapt one project and its related Skills for GPT-6/Astra.",
+    "longDescription": "Independent Skill workflow for GPT-6/Astra adaptation: checks instruction conflicts, workflow drift, evidence, output contracts, delegation, and risk-calibrated verification. Findings are evidence-bound and changes require explicit authorization.",
+    "developerName": "Abdullah Formuli",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive"
+    ],
+    "defaultPrompt": [
+      "Audit this selected project and its related Skills for Astra Skill Optimizer compatibility.",
+      "Find the highest-risk outdated Skill constraint with evidence and one next action.",
+      "After I authorize it, apply only the approved Skill changes to the listed files."
+    ]
+  }
+}
